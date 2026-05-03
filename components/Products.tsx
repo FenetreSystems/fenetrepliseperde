@@ -410,7 +410,7 @@ function KetenIcon({ color }: { color: string }) {
 function BaskiliIcon({ color }: { color: string }) {
   return (
     <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-      <rect x="3" y="3" width="22" height="22" rx="4" fill={color} opacity="0.08" stroke={color} strokeWidth="1" opacity2="0.3" />
+      <rect x="3" y="3" width="22" height="22" rx="4" fill={color} opacity="0.08" stroke={color} strokeWidth="1" />
       <circle cx="10" cy="10" r="3" fill={color} opacity="0.5" />
       <circle cx="18" cy="10" r="2" fill={color} opacity="0.3" />
       <circle cx="14" cy="17" r="3.5" fill={color} opacity="0.6" />
